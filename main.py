@@ -10,9 +10,8 @@ futures shorts covering once funding flips negative.
 import os
 
 ENTRY = (
-    "SOL closes December 10 at $68.40 as perp shorts rush to cover after "
-    "funding flips negative, squeezing the crowded short book built on "
-    "the dip below $62."
+    "SOL closes December 10 at $68.40 as perp funding flips negative, "
+    "forcing the shorts piled in below $62 to scramble back at any price."
 )
 
 
